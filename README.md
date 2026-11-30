@@ -284,3 +284,11 @@ pytest contracts/blocklist_consensus/tests/test_gateway_service.py -v
 ## Part of the AlgoVoi platform
 
 [AlgoVoi](https://algovoi.co.uk) is a multi-chain x402 payment gateway. This contract is the on-chain enforcement layer for the gateway's compliance blocklist, complementing off-chain sanctions screening (OFSI / OFAC SDN / EU Consolidated).
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-Hand`](https://github.com/chopmob-cloud/AlgoVoi-Hand): the compliance-first, multi-protocol payment gateway
+- [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
+<!-- related:end -->
